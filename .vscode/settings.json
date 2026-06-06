@@ -1,0 +1,9 @@
+{
+    "terminal.integrated.profiles.windows": {
+        "PowerShell-Project-Bypass": {
+            "source": "PowerShell",
+            "args": ["-ExecutionPolicy", "Bypass"]
+        }
+    },
+    "terminal.integrated.defaultProfile.windows": "PowerShell-Project-Bypass"
+}
